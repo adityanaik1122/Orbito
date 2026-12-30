@@ -36,8 +36,8 @@ async function getVlogs(req, res) {
  * Protected cron job — fetches 15 fresh YouTube travel vlogs and upserts into DB.
  */
 async function fetchAndStoreVlogs(req, res) {
-  const secret = req.headers['x-cron-secret'] || req.query.secret;
-  if (process.env.CRON_SECRET && secret !== process.env.CRON_SECRET) {
+  const secret = req.headers['x-cron-secret'];
+  if (!process.env.CRON_SECRET || secret !== process.env.CRON_SECRET) {
     return res.status(401).json({ error: 'Unauthorised' });
   }
 

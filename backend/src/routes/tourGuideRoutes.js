@@ -1,4 +1,5 @@
 const express = require('express');
+const { trackingLimiter } = require('../middleware/rateLimiter');
 const { sendNotification } = require('../services/emailService');
 const router = express.Router();
 
@@ -12,7 +13,7 @@ function row(label, value) {
 }
 
 // POST /api/tour-guides/notify-registration  — email admin when a guide signs up
-router.post('/notify-registration', async (req, res) => {
+router.post('/notify-registration', trackingLimiter, async (req, res) => {
   try {
     const { guide } = req.body;
     if (!guide) return res.status(400).json({ error: 'guide data required' });
@@ -56,7 +57,7 @@ router.post('/notify-registration', async (req, res) => {
 });
 
 // POST /api/tour-guides/notify-status  — email guide when admin approves or rejects
-router.post('/notify-status', async (req, res) => {
+router.post('/notify-status', trackingLimiter, async (req, res) => {
   try {
     const { email, name, status, rejectionReason } = req.body;
     if (!email || !status) return res.status(400).json({ error: 'email and status required' });

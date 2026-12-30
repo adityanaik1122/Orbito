@@ -46,8 +46,8 @@ async function getBlogPosts(req, res) {
  * Protect with CRON_SECRET env var. Call daily via any cron service.
  */
 async function fetchAndStoreBlogPosts(req, res) {
-  const secret = req.headers['x-cron-secret'] || req.query.secret;
-  if (process.env.CRON_SECRET && secret !== process.env.CRON_SECRET) {
+  const secret = req.headers['x-cron-secret'];
+  if (!process.env.CRON_SECRET || secret !== process.env.CRON_SECRET) {
     return res.status(401).json({ error: 'Unauthorised' });
   }
 
