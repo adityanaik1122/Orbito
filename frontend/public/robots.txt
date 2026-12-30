@@ -9,4 +9,4 @@ Disallow: /checkout
 Disallow: /operator/dashboard
 Disallow: /admin
 
-Sitemap: https://orbitotrip.com/sitemap.xml
+Sitemap: https://www.orbitotrip.com/sitemap.xml
