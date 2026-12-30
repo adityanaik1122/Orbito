@@ -3,7 +3,7 @@ import * as React from "react"
 const Card = React.forwardRef(({ className, ...props }, ref) => (
   <div
     ref={ref}
-    className={"rounded-lg border border-border bg-card text-card-foreground shadow-sm " + (className || "")}
+    className={"rounded-2xl border border-border/60 bg-card text-card-foreground shadow-[0_1px_2px_rgba(0,0,0,0.04),0_8px_24px_rgba(0,0,0,0.06)] " + (className || "")}
     {...props}
   />
 ))
