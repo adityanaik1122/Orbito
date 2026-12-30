@@ -29,10 +29,13 @@ const openaiClient = makeOpenAIClient();
 
 // ── Per-provider generators ───────────────────────────────────────────────────
 
+// Groq models verified against the live /models list. Old llama-3.x and gemma2 ids
+// were removed by Groq (404 / decommissioned), which silently broke AI itineraries.
 const GROQ_MODELS = [
-  'llama-3.3-70b-versatile',
-  'llama-3.1-8b-instant',
-  'gemma2-9b-it',
+  'qwen/qwen3.8-27b',
+  'openai/gpt-oss-120b',
+  'openai/gpt-oss-20b',
+  'allam-2-7b',
 ];
 
 const GEMINI_MODELS = [
