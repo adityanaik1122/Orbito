@@ -3,13 +3,6 @@
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "framework": "vite",
-  "redirects": [
-    {
-      "source": "/sitemap.xml",
-      "destination": "https://orbito.onrender.com/sitemap.xml",
-      "permanent": false
-    }
-  ],
   "rewrites": [
     {
       "source": "/(.*)",
