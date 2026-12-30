@@ -205,7 +205,7 @@ const HomePage = () => {
               <form onSubmit={handleSubmit} className="pt-2">
                 <div className="relative max-w-2xl mx-auto">
                   <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-2xl blur opacity-40" />
-                  <div className="relative flex items-center bg-white rounded-2xl overflow-hidden shadow-2xl">
+                  <div className="relative flex items-center bg-white rounded-full overflow-hidden shadow-2xl">
                     <input
                       type="text"
                       value={query}
@@ -217,7 +217,7 @@ const HomePage = () => {
                     <div className="pr-2">
                       <Button
                         type="submit"
-                        className="bg-gradient-to-r from-[#0B3D91] to-[#0EA5E9] hover:from-[#092C6B] hover:to-[#0284c7] text-white font-semibold px-5 py-3 rounded-xl flex items-center gap-2"
+                        className="bg-gradient-to-r from-[#0B3D91] to-[#0EA5E9] hover:from-[#092C6B] hover:to-[#0284c7] text-white font-semibold px-6 py-3 rounded-full flex items-center gap-2 m-1.5"
                       >
                         <Sparkles className="w-4 h-4" />
                         Plan my trip
