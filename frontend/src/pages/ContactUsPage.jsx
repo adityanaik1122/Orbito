@@ -22,7 +22,7 @@ const ContactUsPage = () => {
         {
             icon: Mail,
             title: 'Email',
-            value: 'TeamOrbito@protonmail.com',
+            value: 'orbitotripofficial@gmail.com',
             description: 'We reply within 24 hours'
         },
         {

@@ -23,9 +23,9 @@ const Footer = () => {
                 <Phone className="w-4 h-4" />
                 <span className="text-sm">+44 7566 215425</span>
               </a>
-              <a href="mailto:TeamOrbito@protonmail.com" className="flex items-center gap-3 text-gray-600 hover:text-[#0B3D91] transition-colors">
+              <a href="mailto:orbitotripofficial@gmail.com" className="flex items-center gap-3 text-gray-600 hover:text-[#0B3D91] transition-colors">
                 <Mail className="w-4 h-4" />
-                <span className="text-sm">TeamOrbito@protonmail.com</span>
+                <span className="text-sm">orbitotripofficial@gmail.com</span>
               </a>
               <div className="flex items-start gap-3 text-gray-600">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />

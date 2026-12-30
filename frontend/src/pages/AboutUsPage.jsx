@@ -123,14 +123,14 @@ const AboutUsPage = () => {
                             </a>
                             
                             <a 
-                                href="mailto:TeamOrbito@protonmail.com" 
+                                href="mailto:orbitotripofficial@gmail.com" 
                                 className="flex flex-col items-center p-6 rounded-xl border border-gray-200 hover:border-[#0B3D91] hover:shadow-md transition-all group"
                             >
                                 <div className="w-12 h-12 bg-[#0B3D91]/10 rounded-full flex items-center justify-center mb-3 group-hover:bg-[#0B3D91] transition-colors">
                                     <Mail className="w-6 h-6 text-[#0B3D91] group-hover:text-white transition-colors" />
                                 </div>
                                 <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
-                                <p className="text-sm text-gray-600 text-center break-all">TeamOrbito@protonmail.com</p>
+                                <p className="text-sm text-gray-600 text-center break-all">orbitotripofficial@gmail.com</p>
                             </a>
                             
                             <div className="flex flex-col items-center p-6 rounded-xl border border-gray-200">

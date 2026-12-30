@@ -536,7 +536,7 @@ const MyAccountPage = () => {
                     </Button>
                     <div className="pt-2">
                       <a
-                        href="mailto:TeamOrbito@protonmail.com?subject=Data%20Deletion%20Request"
+                        href="mailto:orbitotripofficial@gmail.com?subject=Data%20Deletion%20Request"
                         className="text-xs text-gray-500 hover:text-[#0B3D91] underline"
                       >
                         Request account data deletion
